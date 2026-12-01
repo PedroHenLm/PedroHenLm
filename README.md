@@ -1,58 +1,120 @@
+<!-- BANNER PERSONALIZADO -->
 <div align="center">
-  <h1>Olá, eu sou o Pedro Henrique! 👋</h1>
-  <p><strong>Desenvolvedor Full Stack | Em formação pelo SENAI</strong></p>
-
-  <p>
-    <a href="https://linkedin.com/in/SEU_LINKEDIN_AQUI">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:seuemail@exemplo.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-  </p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=24273A&height=120&section=header&text=Pedro%20Henrique%20Lopes%20Machado&fontSize=40&fontColor=CAD3F5&animation=fadeIn&fontAlignY=35" width="100%" />
 </div>
 
----
-
-### 🚀 Sobre Mim
-
-Desenvolvedor orientado a soluções, focado na criação de aplicações web e mobile eficientes, escaláveis e com boa experiência de usuário.
-
-* 🎓 Cursando **Técnico em Desenvolvimento de Sistemas** pelo **SENAI**.
-* 💻 Atuação no **Back-end** e **Front-end**, construindo de APIs RESTful a interfaces responsivas.
-* 🎯 Foco principal no ecossistema JavaScript (**Node.js**, **React** e **React Native**).
-* 📈 Sempre buscando aprimorar arquitetura de código, segurança e boas práticas de desenvolvimento.
-
----
-
-### 🛠️ Tecnologias e Ferramentas
-
-**Front-end & Mobile**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Back-end & Banco de Dados**
-![NodeJS](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Controle de Versão**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-### 📊 Estatísticas do GitHub
-
+<!-- TYPING ANIMATION -->
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=PedroHenLm&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroHenLm&layout=compact&theme=dark" alt="Linguagens mais usadas" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=C6A0F6&center=true&vCenter=true&width=600&lines=Desenvolvedor+Full+Stack;Node.js+%7C+React+%7C+React+Native;Sempre+aprendendo+e+construindo" alt="Typing SVG" />
+  </a>
 </div>
 
----
+<br>
+
+<!-- SOBRE MIM -->
+## 🧑‍💻 Sobre mim
+
+Desenvolvedor **Full Stack** focado em construir aplicações que funcionam bem tanto no ecossistema web quanto no mobile. Gosto de trabalhar com código limpo, interfaces funcionais e integrações que resolvem problemas reais.
+
+- 🔭 Atualmente desenvolvendo projetos com **React**, **React Native** e **Node.js**.
+- 🌱 Estudando e aprofundando conhecimentos em **TypeScript** e **PostgreSQL**.
+- 🎨 Sim, este perfil segue a paleta **Catppuccin Macchiato**.
+- 📫 Como me encontrar: [LinkedIn](https://www.linkedin.com/in/pedrohenriquelm)
+
+<br>
+
+<!-- TECNOLOGIAS COM ÍCONES -->
+## 🛠️ Tecnologias
 
 <div align="center">
-  <p><i>"A constante evolução tecnológica começa com a vontade de aprender diariamente."</i></p>
+  <img src="https://skillicons.dev/icons?i=nodejs,react,react,js,html5,css,tailwind,lua,git,github,ts,postgres&theme=dark" alt="Tecnologias" />
+</div>
+
+<br>
+
+<!-- PROJETOS EM CARDS -->
+## 🚀 Projetos em destaque
+
+<div align="center">
+  <a href="https://github.com/PedroHenLm/Intera-Sesi-React">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PedroHenLm&repo=Intera-Sesi-React&theme=catppuccin_macchiato&hide_border=true" alt="Intera-Sesi-React" />
+  </a>
+  <a href="https://github.com/PedroHenLm/Intera-Sesi-Mobile">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PedroHenLm&repo=Intera-Sesi-Mobile&theme=catppuccin_macchiato&hide_border=true" alt="Intera-Sesi-Mobile" />
+  </a>
+  <a href="https://github.com/PedroHenLm/Shell-Lua-Integration">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=PedroHenLm&repo=Shell-Lua-Integration&theme=catppuccin_macchiato&hide_border=true" alt="Shell-Lua-Integration" />
+  </a>
+</div>
+
+<br>
+
+<!-- GITHUB STATS & TOP LANGUAGES -->
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=PedroHenLm&show_icons=true&theme=catppuccin_macchiato&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroHenLm&layout=compact&theme=catppuccin_macchiato&hide_border=true&langs_count=6" alt="Top Languages" />
+</div>
+
+<br>
+
+<!-- STREAK -->
+## 🔥 Sequência de contribuições
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PedroHenLm&theme=catppuccin-macchiato&hide_border=true&background=24273A&stroke=CAD3F5&ring=C6A0F6&fire=C6A0F6&currStreakNum=C6A0F6&sideNums=CAD3F5&currStreakLabel=C6A0F6&sideLabels=CAD3F5&dates=B8C0E0" alt="GitHub Streak" />
+</div>
+
+<br>
+
+<!-- ACTIVITY GRAPH -->
+## 📈 Gráfico de Atividade
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=PedroHenLm&bg_color=24273A&color=CAD3F5&line=C6A0F6&point=8BD5CA&area=true&hide_border=true" alt="Activity Graph" />
+</div>
+
+<br>
+
+<!-- GITHUB TROPHIES -->
+## 🏆 Troféus
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=PedroHenLm&theme=algolia&column=7&margin-w=10&margin-h=10&no-bg=true&no-frame=true" alt="GitHub Trophies" />
+</div>
+
+<br>
+
+<!-- SNAKE CONTRIBUTION -->
+## 🐍 Contribuições
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroHenLm/PedroHenLm/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/PedroHenLm/PedroHenLm/output/github-snake.svg" />
+    <img alt="Snake animation" src="https://raw.githubusercontent.com/PedroHenLm/PedroHenLm/output/github-snake.svg" width="100%" />
+  </picture>
+</div>
+
+<br>
+
+<!-- REDES SOCIAIS -->
+## 🌐 Redes Sociais
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/pedrohenriquelm" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-24273A?style=for-the-badge&logo=linkedin&logoColor=C6A0F6" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/PedroHenLm" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-24273A?style=for-the-badge&logo=github&logoColor=CAD3F5" alt="GitHub" />
+  </a>
+</div>
+
+<br>
+
+<!-- RODAPÉ PERSONALIZADO -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=24273A&height=100&section=footer&text=Obrigado%20pela%20visita!&fontSize=20&fontColor=CAD3F5&animation=twinkling" width="100%" />
 </div>
